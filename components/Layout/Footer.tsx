@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { contactHref, trackedUrl } from "../../lib/links";
 const socials = [
   ["GitHub", "https://github.com/pratikdevdas"],
@@ -27,6 +28,7 @@ export default function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© Pratik Dev Das</span>
+        <Link href="/ai-info">AI info</Link>
       </div>
     </footer>
   );

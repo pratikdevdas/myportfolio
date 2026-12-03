@@ -607,3 +607,6 @@ body {
     transition: none;
   }
 }
+.ai-info .project-body h2:not(:first-child) {
+  margin-top: 40px;
+}

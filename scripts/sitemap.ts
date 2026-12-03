@@ -7,6 +7,7 @@ async function main() {
     "/",
     "/projects",
     "/blog",
+    "/ai-info",
     ...projects.map((p) => `/projects/${p.id}`),
     ...(await readPosts()).map((p) => `/blog/${p.slug}`),
   ];
