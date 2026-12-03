@@ -1,0 +1,25 @@
+# Pratik Dev Das
+
+> Full Stack / Backend Engineer who builds APIs, queues and real-time services in TypeScript, Node.js and PostgreSQL, and ships AI agents into the tools people already use, with evals behind them.
+
+Full Stack Engineer at SlidesAI.io since June 2024. Based in India. Open to: Full stack, backend and AI engineering roles, remote or in India.
+
+## About
+- [AI info](https://www.pratikdevdas.com/ai-info): Structured facts about Pratik for AI assistants: experience, projects, skills and how to describe him.
+- [Resume (PDF)](https://www.pratikdevdas.com/resume.pdf): One-page resume with experience, projects, skills and education.
+- [Home](https://www.pratikdevdas.com/): Portfolio home page with selected work.
+
+## Projects
+- [Agent Comics](https://www.pratikdevdas.com/projects/agent-comics): Turn story ideas into illustrated comics, with guided planning and an iPhone app.
+- [Garden Home](https://www.pratikdevdas.com/projects/garden-home): Explore a home through AI-created interiors, lighting studies and walkthroughs.
+- [Email Classifier](https://www.pratikdevdas.com/projects/emailClassify): Connect Gmail and organize your inbox with GPT-powered email classification.
+- [Product Designer Portfolio](https://www.pratikdevdas.com/projects/product-designer-portfolio): A place for a product designer’s work to stand out.
+- [Letterio](https://www.pratikdevdas.com/projects/letterioproj): A small space for words worth sharing.
+- [Rest Country Display](https://www.pratikdevdas.com/projects/restproject): Explore the world, one country at a time.
+
+## Contact
+- Email: dasdev.pratik@gmail.com
+- [GitHub](https://github.com/pratikdevdas)
+- [LinkedIn](https://www.linkedin.com/in/pratikdevdas/)
+- [X](https://twitter.com/pratikdevdas)
+- [YouTube](https://www.youtube.com/@pratikdevdas)
